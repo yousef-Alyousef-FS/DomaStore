@@ -1,6 +1,7 @@
 package com.doma_store_system.products;
 import com.doma_store_system.products.Product;
-import com.supply_chain_system.settings.AppSettings;
+
+import com.doma_store_system.settings.AppSettings;
 
 import java.io.*;
 import java.util.ArrayList;
