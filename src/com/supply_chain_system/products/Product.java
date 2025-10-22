@@ -1,0 +1,61 @@
+package com.supply_chain_system.products;
+
+import java.io.Serializable;
+
+public class Product implements Serializable {
+    private String ID ;
+    private String Name;
+    private float Price;
+    private float Quantity;
+    //  Setters & Getters
+
+    public String getID() {
+        return ID;
+    }
+    public void setID(String ID) {
+        this.ID = ID;
+    }
+
+    public String getName() {
+        return Name;
+    }
+    public void setName(String name) {
+        Name = name;
+    }
+
+    public float getPrice() {
+        return Price;
+    }
+    public void setPrice(float price) {
+        Price = price;
+    }
+
+    public float getQuantity() {
+        return Quantity;
+    }
+    public void setQuantity(float quantity) {
+        Quantity = quantity;
+    }
+
+    //  Constructors
+
+    public Product(String name, float price, float quantity, String ID) {
+        Name = name;
+        Price = price;
+        Quantity = quantity;
+        this.ID = ID;
+    }
+    public Product() {
+
+        Name = "";
+        Price = 0.0f;
+        Quantity = 0.0f;
+        this.ID = "";
+    }
+    public Product(String name, float price, float quantity) {
+        Name = name;
+        Price = price;
+        Quantity = quantity;
+
+    }
+}
