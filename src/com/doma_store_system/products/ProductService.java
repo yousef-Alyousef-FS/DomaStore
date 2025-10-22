@@ -1,7 +1,11 @@
-package com.supply_chain_system.products;
+package com.doma_store_system.products;
 
 import java.util.List;
 import java.util.stream.Collectors;
+
+// هاد بدك تعتبرو وسيط بين الكلاس المسؤول عن التخزين و الواجهات
+// و يلي بميز هاد الكلاس انو فرضا بدك تعمل تقرير عن اكتر منتج استهلاكا
+// فبتكتب الفانكشن المسؤول عن هي الشغلة هون
 
 public class ProductService {
 

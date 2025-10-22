@@ -1,6 +1,12 @@
-package com.supply_chain_system.products;
+package com.doma_store_system.products;
 
 import java.io.Serializable;
+//هاد الكلاس بمثل بنية المنتج ما الو علاقة غير بالتخزين بس
+
+
+// بس في شغلة مشان ما تتساءل عنها
+// نحنا بدنا نخزن المنتج متل ما هو بالملف يعني بدك نعتبر الأوبجيكت متل ما هو عم يتخزن في الملف
+// و لحتى نعمل هيك لازم يكون الكلاس بطبق الواجهة Serializable
 
 public class Product implements Serializable {
     private String ID ;

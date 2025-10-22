@@ -1,10 +1,17 @@
-package com.supply_chain_system.products;
+package com.doma_store_system.products;
+import com.doma_store_system.products.Product;
 import com.supply_chain_system.settings.AppSettings;
 
 import java.io.*;
 import java.util.ArrayList;
 import java.util.List;
-
+// هاد الكلاس المسؤول عن تخزين المنتج في قاعدة البيانات
+// في حالتنا هي استخدمنا ملفات ممكن فيما بعد نستخدم داتا بيز اسهل بكتير بالتعامل
+// بشكل اساسي عنا اربع عمليات اسمها CRUD
+// Creat, Read , Update , Delete
+// لازم نعملها بهاد الكلاس
+// ممكن نخصص كل عملية اكتر يعني بدل ما تبدل معلومات المنتج كلو
+// بتعمل فانكشن بس لتعدل على السعر مثلا
 public class ProductRepository {
 
     private static List<Product> products = new ArrayList<>();
