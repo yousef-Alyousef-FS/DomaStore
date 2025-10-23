@@ -71,6 +71,7 @@ public class ProductRepository {
         }
         catch (IOException e)
         {
+            e.printStackTrace();
             return false;
         }
     }

@@ -6,7 +6,7 @@ import java.io.File;
 
 public class AppSettings {
 
-    private static final String DATA_DIR = "C:\\Coding\\Java\\Intellij\\Supply Chain System\\data";
+    private static final String DATA_DIR = "data";
 
     public static final String PRODUCTS_FILE = DATA_DIR+"/products.dat";
 

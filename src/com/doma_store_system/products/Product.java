@@ -1,5 +1,6 @@
 package com.doma_store_system.products;
 
+import java.awt.*;
 import java.io.Serializable;
 //هاد الكلاس بمثل بنية المنتج ما الو علاقة غير بالتخزين بس
 
@@ -13,6 +14,7 @@ public class Product implements Serializable {
     private String Name;
     private float Price;
     private float Quantity;
+    private String ImagePath;
     //  Setters & Getters
 
     public String getID() {
@@ -43,7 +45,14 @@ public class Product implements Serializable {
         Quantity = quantity;
     }
 
-    //  Constructors
+    public String getImagePath() {
+        return ImagePath;
+    }
+
+    public void setImage(String ImagePath) {
+        this.ImagePath = ImagePath;
+    }
+//  Constructors
 
     public Product(String name, float price, float quantity, String ID) {
         Name = name;
@@ -56,6 +65,7 @@ public class Product implements Serializable {
         Name = "";
         Price = 0.0f;
         Quantity = 0.0f;
+        ImagePath = "";
         this.ID = "";
     }
     public Product(String name, float price, float quantity) {
@@ -63,5 +73,13 @@ public class Product implements Serializable {
         Price = price;
         Quantity = quantity;
 
+    }
+
+    public Product(String ID, String name, float price, float quantity, String imagePath) {
+        this.ID = ID;
+        Name = name;
+        Price = price;
+        Quantity = quantity;
+        this.ImagePath = imagePath;
     }
 }

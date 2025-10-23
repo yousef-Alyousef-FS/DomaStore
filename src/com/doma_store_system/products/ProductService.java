@@ -24,17 +24,9 @@ public class ProductService {
     public boolean deleteProduct(String ID){
         return productRepository.deleteProduct(ID);
     }
-    public boolean findByIDandFill (String ID , Product product){
-        Product current;
-        if((current = productRepository.findProductByID(ID))!= null)
-        {
-            product.setName(current.getName());
-            product.setPrice(current.getPrice());
-            product.setQuantity(current.getQuantity());
-            product.setID(ID);
-            return true;
-        }
-        else return false;
+    public Product findProductByID(String ID){
+        Product TargetProduct = productRepository.findProductByID(ID);
+       return TargetProduct;
     }
     public List<Product> getAllProducts(){
         return productRepository.productsList();
