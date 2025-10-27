@@ -53,13 +53,6 @@ public class Product implements Serializable {
         this.ImagePath = ImagePath;
     }
 //  Constructors
-
-    public Product(String name, float price, float quantity, String ID) {
-        Name = name;
-        Price = price;
-        Quantity = quantity;
-        this.ID = ID;
-    }
     public Product() {
 
         Name = "";
@@ -68,13 +61,6 @@ public class Product implements Serializable {
         ImagePath = "";
         this.ID = "";
     }
-    public Product(String name, float price, float quantity) {
-        Name = name;
-        Price = price;
-        Quantity = quantity;
-
-    }
-
     public Product(String ID, String name, float price, float quantity, String imagePath) {
         this.ID = ID;
         Name = name;

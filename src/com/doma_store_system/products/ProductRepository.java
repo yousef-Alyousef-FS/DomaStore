@@ -1,5 +1,4 @@
 package com.doma_store_system.products;
-import com.doma_store_system.products.Product;
 
 import com.doma_store_system.settings.AppSettings;
 
@@ -19,15 +18,15 @@ public class ProductRepository {
     private static final String FILE_NAME = AppSettings.PRODUCTS_FILE;
 
     ProductRepository() {
-        AppSettings.initializeDataDirectory();
         loadDataFromFile();
     }
 
-    public  boolean addNewProduct(Product Newproduct) {
+    public static boolean addNewProduct(Product Newproduct) {
         products.add(Newproduct);
+
         return saveToFile();
     }
-    public  boolean updateProduct(String ID ,Product EditedProduct) {
+    public static boolean updateProduct(String ID ,Product EditedProduct) {
         for(Product p : products)
         {
             if(p.getID().equals(ID))
@@ -36,13 +35,14 @@ public class ProductRepository {
                 p.setPrice(EditedProduct.getPrice());
                 p.setQuantity(EditedProduct.getQuantity());
 
+
                 return saveToFile();
             }
         }
 
         return false;
     }
-    public  boolean deleteProduct(String ID) {
+    public static boolean deleteProduct(String ID) {
         if(products.removeIf(product -> product.getID().equals(ID)))
         {
             return saveToFile();
@@ -50,7 +50,7 @@ public class ProductRepository {
 
         return false;
     }
-    public  Product findProductByID(String ID ) {
+    public static Product findProductByID(String ID ) {
         for(Product p : products)
         {
             if(p.getID().equals(ID))
@@ -61,9 +61,7 @@ public class ProductRepository {
         return null;
     }
 
-    private  boolean saveToFile()  {
-
-
+    private static boolean saveToFile()  {
         try(ObjectOutputStream oos = new ObjectOutputStream(new FileOutputStream(FILE_NAME)))
         {
             oos.writeObject(products);
@@ -91,10 +89,11 @@ public class ProductRepository {
         catch (Exception e)
         {
             products = new ArrayList<>();
+
         }
     }
 
-    public  List<Product> productsList()
+    public static List<Product> productsList()
     {
         return products;
     }
